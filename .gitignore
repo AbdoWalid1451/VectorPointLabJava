@@ -1,0 +1,40 @@
+# Build output
+target/
+out/
+build/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse / VS Code / NetBeans
+.classpath
+.project
+.settings/
+.vscode/
+nbproject/
+
+# Maven
+dependency-reduced-pom.xml
+pom.xml.tag
+pom.xml.releaseBackup
+release.properties
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+hs_err_pid*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Packaged archives
+*.jar
+*.war
+*.zip
